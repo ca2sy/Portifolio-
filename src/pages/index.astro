@@ -1,0 +1,121 @@
+---
+import '../styles/global.css';
+import { profile, nav, marquee, experience, achievements, projects, skills, contact } from '../data/content';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{profile.name} · Desenvolvedora full stack</title>
+    <meta name="description" content="Portfólio de Rafaela Sousa Costa, estudante de Engenharia de Software e desenvolvedora full stack em Teresina, PI." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <header class="container site-header">
+      <a class="logo" href="#topo">{profile.handle}</a>
+      <nav class="nav" aria-label="Principal">
+        {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+      </nav>
+    </header>
+
+    <main>
+      <section id="topo" class="container hero">
+        <div class="eyebrow">
+          <span>{profile.issue}</span>
+          <span class="badge">{profile.badge}</span>
+        </div>
+        <h1>Desenvolvedora <span class="mark">full stack.</span></h1>
+        <p class="lede">{profile.lede}</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="#trajetoria">Ver trajetória</a>
+          <a class="btn btn-pink" href="https://github.com/ca2sy">GitHub →</a>
+        </div>
+      </section>
+
+      <div class="marquee">
+        {marquee.map((item, i) => (<><span>{item}</span>{i < marquee.length - 1 && <span aria-hidden="true">✱</span>}</>))}
+      </div>
+
+      <section id="trajetoria" class="container section first">
+        <div class="section-head"><h2>Trajetória</h2><span>/ experiência e liderança</span></div>
+        <div class="timeline">
+          {experience.map((item) => (
+            <div class={item.highlight ? 'row hl' : 'row'}>
+              <div class="row-date">{item.date}</div>
+              <div class="row-body">
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+                {item.tags.length > 0 && <div class="chips">{item.tags.map((t) => <span>{t}</span>)}</div>}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="conquistas" class="container section">
+        <div class="section-head"><h2>Conquistas</h2><span>/ 2025–2026</span></div>
+        <div class="grid">
+          {achievements.map((a) => (
+            <article class={`card ${a.tone}`}>
+              <div class="card-meta"><span>{a.num}</span><span>{a.tag}</span></div>
+              <h3>{a.title}</h3>
+              <p>{a.text}</p>
+              <div class="chips">{a.tags.map((t) => <span>{t}</span>)}</div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="projetos" class="container section">
+        <div class="section-head"><h2>Projeto</h2><span>/ em destaque</span></div>
+        <div class="grid">
+          {projects.map((p) => (
+            <article class="card pink big wide">
+              <div class="card-meta"><span>{p.num}</span><span>{p.tag}</span></div>
+              <h3>{p.title}</h3>
+              <p>{p.text}</p>
+              <div class="chips">{p.tags.map((t) => <span>{t}</span>)}</div>
+              <a class="card-link" href={p.href}>{p.linkLabel}</a>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="sobre" class="about">
+        <div class="container about-grid">
+          <div class="about-left">
+            <h2>Sobre</h2>
+            <div class="photo">
+              {profile.photo ? <img src={profile.photo} alt={`Foto de ${profile.name}`} /> : <span>[SUA FOTO AQUI]</span>}
+            </div>
+          </div>
+          <div class="about-right">
+            <p class="big-text">{profile.about}</p>
+            <p>{profile.education}</p>
+            <h3>Competências</h3>
+            <div class="skills">
+              {skills.map(([k, v]) => <div><strong>{k}</strong> · {v}</div>)}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="contact">
+        <div class="container">
+          <h2>Vamos conversar?</h2>
+          <div class="contact-links">
+            {contact.map((c) => <a href={c.href}>{c.label}</a>)}
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><span>© 2026 {profile.name}</span><span>Feito em Teresina, PI</span></footer>
+  </body>
+</html>
