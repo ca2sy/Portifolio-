@@ -98,6 +98,7 @@ export const skills = [
 ];
 
 export const contact = [
+  { href: 'https://rafaela-sousa.vercel.app', label: 'Portfólio' },
   { href: 'https://github.com/ca2sy', label: 'github.com/ca2sy' },
   { href: 'https://linkedin.com/in/rafaela-sousa-costa', label: 'linkedin.com/in/rafaela-sousa-costa' },
   { href: 'mailto:rafaelaengsousa@gmail.com', label: 'rafaelaengsousa@gmail.com' },
