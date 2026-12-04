@@ -4,8 +4,7 @@ export const profile = {
   name: 'Rafaela Sousa Costa',
   handle: 'ca2sy_',
   badge: 'ESTAGIÁRIA NA SEPLAN',
-  issue: 'ZINE Nº 01 · PORTFÓLIO 2026',
-  lede: 'Oi, eu sou a Rafaela Sousa Costa, estudante de Engenharia de Software (6º período) no iCEV, em Teresina. Desenvolvo sistemas com Java, Next.js e Django e gosto de resolver problemas.',
+  lede: 'Estudante do 6º período de Engenharia de Software no iCEV, em Teresina, desenvolvo sistemas com Java, Next.js e Django. Busco criar soluções tecnológicas úteis, que acompanhem os avanços da área e atendam a necessidades reais.',
   about:
     'Já possuo experiência em desenvolvimento de sistemas e sites. Trabalho atualmente como estagiária de desenvolvimento para o setor público. Lidero projetos de extensão e de pesquisa e participo em maratonas de programação. Gosto de unir técnica, liderança e trabalho em equipe.',
   education: 'Bacharelado em Engenharia de Software, 6º período, IRA 9,50.',
