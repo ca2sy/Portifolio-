@@ -15,6 +15,7 @@ export const profile = {
 export const nav = [
   { href: '#trajetoria', label: 'Trajetória' },
   { href: '#conquistas', label: 'Conquistas' },
+  { href: '#certificados', label: 'Certificados' },
   { href: '#projetos', label: 'Projeto' },
   { href: '#sobre', label: 'Sobre' },
   { href: '#contato', label: 'Contato' },
@@ -72,6 +73,81 @@ export const achievements = [
     text: '“Explorando Soluções de Comunicação Aumentativa e Alternativa para o TEA”, publicado no livro do congresso e apresentado em sessão técnica, com feedback de outros participantes.',
     tags: ['Pesquisa', 'CAA e TEA', 'Coautoria'],
     tone: 'vanilla',
+  },
+];
+
+export const certificates = [
+  {
+    category: 'CURSO · ORACLE',
+    title: 'Java Fundamentals',
+    detail: 'Conclusão em maio de 2026',
+    href: '/certificados/oracle-java-fundamentals.pdf',
+  },
+  {
+    category: 'CURSO · ORACLE',
+    title: 'Database Programming with SQL',
+    detail: 'Conclusão em outubro de 2026',
+    href: '/certificados/oracle-database-programming-sql.pdf',
+  },
+  {
+    category: 'CURSO · RED HAT',
+    title: 'Getting Started with Linux Fundamentals',
+    detail: 'RH104 · 2025',
+    href: '/certificados/red-hat-linux-fundamentals.pdf',
+  },
+  {
+    category: 'FORMAÇÃO COMPLEMENTAR',
+    title: 'Git e GitHub',
+    detail: 'Curso de versionamento de código',
+    href: '/certificados/git-e-github.pdf',
+  },
+  {
+    category: 'PARTICIPAÇÃO · LAESA',
+    title: 'Membro da Liga Acadêmica de Engenharia de Software Aplicada',
+    detail: '2026.1 · 45 horas',
+    href: '/certificados/laesa-membro-2026.pdf',
+  },
+  {
+    category: 'LIDERANÇA · LAESA',
+    title: 'Diretora de Comunicação',
+    detail: 'Setembro de 2024 a setembro de 2025 · 20 horas',
+    href: '/certificados/laesa-diretora-comunicacao.pdf',
+  },
+  {
+    category: 'LIDERANÇA · LAESA',
+    title: 'Diretora de Pesquisa',
+    detail: 'Setembro de 2024 a setembro de 2025 · 72 horas',
+    href: '/certificados/laesa-diretora-pesquisa.pdf',
+  },
+  {
+    category: 'MONITORIA · iCEV',
+    title: 'Programação Orientada a Objetos',
+    detail: '2025.2 · 72 horas',
+    href: '/certificados/monitoria-programacao-orientada-a-objetos.pdf',
+  },
+  {
+    category: 'PESQUISA · iCEV',
+    title: 'Apresentação de artigo na V DNT',
+    detail: 'Congresso de Direito, Negócios e Tecnologia · agosto de 2026',
+    href: '/certificados/apresentacao-artigo-v-dnt.pdf',
+  },
+  {
+    category: 'EVENTO · iCEV',
+    title: 'I Mostra Científica',
+    detail: 'Certificado de participação',
+    href: '/certificados/i-mostra-cientifica-icev.pdf',
+  },
+  {
+    category: 'VIDA ACADÊMICA · iCEV',
+    title: 'Líder de turma em Engenharia de Software',
+    detail: 'Certificado de liderança de turma',
+    href: '/certificados/lider-de-turma.pdf',
+  },
+  {
+    category: 'FORMAÇÃO ACADÊMICA',
+    title: 'Engenharia de Software',
+    detail: 'Certificado iCEV',
+    href: '/certificados/engenharia-de-software.pdf',
   },
 ];
 

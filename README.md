@@ -20,7 +20,7 @@ npm test         # roda os testes E2E (precisa de: npx playwright install chromi
 
 ## Como atualizar o conteúdo
 
-Todo o texto do site fica em `src/data/content.ts`. Para trocar a foto, coloque o arquivo em `public/foto.jpg` e use `photo: '/foto.jpg'`.
+Todo o texto do site fica em `src/data/content.ts`. Para trocar a foto, coloque o arquivo em `public/foto.jpg` e use `photo: '/foto.jpg'`. Os certificados ficam em `public/certificados/`; atualize a lista `certificates` nesse mesmo arquivo ao adicionar ou remover documentos.
 
 ## Estrutura
 

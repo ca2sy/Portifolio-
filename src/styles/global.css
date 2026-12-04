@@ -353,6 +353,14 @@ ul {
   align-self: flex-start;
 }
 
+.certificate-card {
+  min-height: 260px;
+}
+
+.certificate-card .card-link {
+  margin-top: auto;
+}
+
 .about {
   background: var(--baunilha-clara);
   border-top: 3px solid var(--chocolate);

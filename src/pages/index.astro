@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { profile, nav, marquee, experience, achievements, projects, skills, contact } from '../data/content';
+import { profile, nav, marquee, experience, achievements, certificates, projects, skills, contact } from '../data/content';
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -67,6 +67,22 @@ import { profile, nav, marquee, experience, achievements, projects, skills, cont
               <h3>{a.title}</h3>
               <p>{a.text}</p>
               <div class="chips">{a.tags.map((t) => <span>{t}</span>)}</div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="certificados" class="container section">
+        <div class="section-head"><h2>Certificados</h2><span>/ cursos, eventos e atividades</span></div>
+        <div class="grid">
+          {certificates.map((certificate) => (
+            <article class="card certificate-card">
+              <div class="card-meta"><span>{certificate.category}</span></div>
+              <h3>{certificate.title}</h3>
+              <p>{certificate.detail}</p>
+              <a class="card-link" href={certificate.href} target="_blank" rel="noopener noreferrer">
+                Abrir certificado ↗
+              </a>
             </article>
           ))}
         </div>
