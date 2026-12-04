@@ -121,7 +121,7 @@ export const certificates = [
   },
   {
     category: 'MONITORIA · iCEV',
-    title: 'Programação Orientada a Objetos',
+    title: 'Monitoria em Programação Orientada a Objetos (POO)',
     detail: '2025.2 · 72 horas',
     href: '/certificados/monitoria-programacao-orientada-a-objetos.pdf',
   },
@@ -144,9 +144,9 @@ export const certificates = [
     href: '/certificados/lider-de-turma.pdf',
   },
   {
-    category: 'FORMAÇÃO ACADÊMICA',
-    title: 'Engenharia de Software',
-    detail: 'Certificado iCEV',
+    category: 'MONITORIA · iCEV',
+    title: 'Monitoria em Engenharia de Software',
+    detail: 'Monitoria da disciplina',
     href: '/certificados/engenharia-de-software.pdf',
   },
 ];

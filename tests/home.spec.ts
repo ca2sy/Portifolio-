@@ -13,6 +13,8 @@ test('a seção de certificados oferece os 12 PDFs', async ({ page }) => {
   const certificateLinks = page.locator('#certificados a[href$=".pdf"]');
   await expect(certificateLinks).toHaveCount(12);
   await expect(certificateLinks.first()).toHaveAttribute('target', '_blank');
+  await expect(page.getByRole('heading', { name: 'Monitoria em Programação Orientada a Objetos (POO)' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Monitoria em Engenharia de Software' })).toBeVisible();
 });
 
 test('os links de contato estão presentes', async ({ page }) => {
